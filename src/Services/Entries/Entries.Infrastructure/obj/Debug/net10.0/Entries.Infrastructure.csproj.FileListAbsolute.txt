@@ -1,0 +1,17 @@
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Infrastructure.deps.json
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Infrastructure.runtimeconfig.json
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Infrastructure.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Domain.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\bin\Debug\net10.0\Entries.Domain.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.csproj.AssemblyReference.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.AssemblyInfoInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.AssemblyInfo.cs
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries..763ED23F.Up2Date
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\refint\Entries.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\Entries.Infrastructure.genruntimeconfig.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Infrastructure\obj\Debug\net10.0\ref\Entries.Infrastructure.dll

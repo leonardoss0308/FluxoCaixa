@@ -1,0 +1,15 @@
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\bin\Debug\net10.0\Entries.Application.deps.json
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\bin\Debug\net10.0\Entries.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\bin\Debug\net10.0\Entries.Application.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\bin\Debug\net10.0\Entries.Domain.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\bin\Debug\net10.0\Entries.Domain.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.csproj.AssemblyReference.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.AssemblyInfoInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.AssemblyInfo.cs
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.csproj.CoreCompileInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries..A2CC0454.Up2Date
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\refint\Entries.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\Entries.Application.pdb
+D:\Projetos\FluxoCaixa\src\Services\Entries\Entries.Application\obj\Debug\net10.0\ref\Entries.Application.dll

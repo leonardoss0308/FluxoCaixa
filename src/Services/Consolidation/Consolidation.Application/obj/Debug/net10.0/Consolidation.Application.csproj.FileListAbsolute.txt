@@ -1,0 +1,15 @@
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\bin\Debug\net10.0\Consolidation.Application.deps.json
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\bin\Debug\net10.0\Consolidation.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\bin\Debug\net10.0\Consolidation.Application.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\bin\Debug\net10.0\Consolidation.Domain.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\bin\Debug\net10.0\Consolidation.Domain.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.csproj.AssemblyReference.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.AssemblyInfoInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.AssemblyInfo.cs
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.csproj.CoreCompileInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolid.A4644BAA.Up2Date
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\refint\Consolidation.Application.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\Consolidation.Application.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Application\obj\Debug\net10.0\ref\Consolidation.Application.dll

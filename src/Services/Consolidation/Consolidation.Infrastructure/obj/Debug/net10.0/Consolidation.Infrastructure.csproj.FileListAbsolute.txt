@@ -1,0 +1,17 @@
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Infrastructure.deps.json
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Infrastructure.runtimeconfig.json
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Infrastructure.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Domain.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\bin\Debug\net10.0\Consolidation.Domain.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.csproj.AssemblyReference.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.AssemblyInfoInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.AssemblyInfo.cs
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolid.8EADB557.Up2Date
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\refint\Consolidation.Infrastructure.dll
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.pdb
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\Consolidation.Infrastructure.genruntimeconfig.cache
+D:\Projetos\FluxoCaixa\src\Services\Consolidation\Consolidation.Infrastructure\obj\Debug\net10.0\ref\Consolidation.Infrastructure.dll
